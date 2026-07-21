@@ -1,0 +1,6 @@
+__pycache__/
+
+venv/
+sample/
+codex_md/
+outputs/
